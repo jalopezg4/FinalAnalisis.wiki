@@ -14,9 +14,7 @@ Hemos completado el OBJETIVO 3: Despliegue de BookStore en AWS EKS
 con alta disponibilidad, utilizando:
 - AWS EKS para orquestación de Kubernetes
 - RDS MySQL Multi-AZ para redundancia
-- MySQL replicado en el cluster como fallback
 - EFS para almacenamiento compartido
-- Y soporte para múltiples usuarios concurrentes
 
 A continuación les mostraré cómo funciona todo esto en producción."
 ```
